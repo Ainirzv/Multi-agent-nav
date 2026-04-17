@@ -5,6 +5,11 @@
 This project implements a high-fidelity autonomous multi-robot navigation system using **ROS 2 Humble**, **Nav2**, and **Gazebo Classic**. The system simulates a swarm of **5 TurtleBot3 Burger robots** operating within a shared environment, coordinated via custom logic, and monitored by a ceiling-mounted "Global Observer" camera for ground-truth verification.
 
 ---
+## 📸 Simulation Preview
+
+| Gazebo Multi-Robot Environment | RViz view of tb1 |
+| :---: | :---: |
+| ![Gazebo View](https://github.com/Ainirzv/Multi-agent-nav/raw/main/Screenshot%20from%202026-04-18%2005-48-15.png) | ![OpenCV View](https://github.com/Ainirzv/Multi-agent-nav/raw/main/Screenshot%20from%202026-04-18%2005-57-10.png) |
 
 ## 📌 Origin & Acknowledgments
 This repository is a specialized extension of the multi-robot framework developed by **Arshad Mehmood**.
@@ -98,19 +103,3 @@ source install/setup.bash
 ## 📝 License
 Distributed under the Apache License 2.0.
 
-## 👥 Authors
-* **Aini Rizvi** - *Implementation and Scaling*
-* **Arshad Mehmood** - *Base Multi-Robot Framework*
-```
-
----
-
-### Instructions for adding images:
-1.  In your GitHub repository, create a folder named `media`.
-2.  Upload your simulation screenshots (e.g., `gazebo.png` and `opencv.png`) to that folder.
-3.  Add the following lines at the end of the `README.md` to display them:
-    ```markdown
-    ## 📸 Simulation Preview
-    ![Gazebo Simulation](media/gazebo.png)
-    ![OpenCV Ceiling View](media/opencv.png)
-    ```
